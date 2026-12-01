@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Финансы">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<title>Финансы</title>
+</head>
+<body>
+<main id="view"></main>
+
+<nav class="tabbar">
+  <button data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9.5a1.5 1.5 0 0 1-1.5 1.5H15v-7H9v7H4.5A1.5 1.5 0 0 1 3 20.5z"/></svg><span>Главная</span></button>
+  <button data-tab="stats"><svg viewBox="0 0 24 24"><path d="M11 3.05V13h9.95A10 10 0 1 1 11 3.05z"/><path d="M13 1.05A10 10 0 0 1 22.95 11H13z"/></svg><span>Обзор</span></button>
+  <button data-tab="history"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2.5"/></svg><span>История</span></button>
+  <button data-tab="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.6" fill="#1c1c1e"/><circle cx="15" cy="17" r="2.6" fill="#1c1c1e"/></svg><span>Ещё</span></button>
+</nav>
+<button class="fab" data-act="new" data-type="exp" aria-label="Добавить расход">+</button>
+
+<div id="sheet" class="sheet-wrap" hidden>
+  <div class="backdrop" data-act="close"></div>
+  <div class="sheet" id="sheet-body"></div>
+</div>
+<div id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
